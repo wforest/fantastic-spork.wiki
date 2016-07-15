@@ -1,3 +1,6 @@
+##Commands
+    npm run dev  
+    sh sandbox-sync.sh 
 ###View Mobile w/o Removing Cookie
     ?devicedebug=mobile
 ###Change name of a remote
