@@ -1,6 +1,7 @@
 ##Commands
     npm run dev  
     sh sandbox-sync.sh 
+    dw-utils watch
 ###View Mobile w/o Removing Cookie
     ?devicedebug=mobile
 ###Change name of a remote
