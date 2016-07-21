@@ -7,6 +7,8 @@
     git remote rename [CurrentName] [NewName]
 ###Store github username and password
     git config --global credential.helper osxkeychain
+###Set Default Text Editor to Textmate
+    git config --global core.editor "mate -w"
 ###Links
 * [Sandbox](https://dev23-na-wwwinc.demandware.net/on/demandware.store/Sites-Site/default/)  
 * [Jira](https://jira.cqlcorp.com)
