@@ -8,6 +8,9 @@
 ###Store github username and password
     git config --global credential.helper osxkeychain
 ###Set Default Text Editor to Textmate
+    mkdir ~/bin
+    export PATH="$HOME/bin:$PATH" 
+    ln -s /Applications/TextMate.app/Contents/Resources/mate ~/bin/mate
     git config --global core.editor "mate -w"
 ###Links
 * [Sandbox](https://dev23-na-wwwinc.demandware.net/on/demandware.store/Sites-Site/default/)  
