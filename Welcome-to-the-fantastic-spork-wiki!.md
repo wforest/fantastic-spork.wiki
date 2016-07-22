@@ -4,6 +4,9 @@
     dw-utils watch
 ###View Mobile w/o Removing Cookie
     ?devicedebug=mobile
+###Create an Alias for Branch Checkout
+    git config --global alias.[aliasName] 'checkout [branchName]'
+    git [aliasName]
 ###Change name of a remote
     git remote rename [CurrentName] [NewName]
 ###Store github username and password
