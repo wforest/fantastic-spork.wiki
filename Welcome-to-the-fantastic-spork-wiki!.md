@@ -8,9 +8,11 @@
     git config --global alias.[aliasName] 'checkout [branchName]'
     git [aliasName]
 ###Change name of a remote
-    git remote rename [CurrentName] [NewName]
+    git remote rename [currentName] [newName]
 ###Store github username and password
     git config --global credential.helper osxkeychain
+###ADD New Repository
+     git remote add upstream [remoteRepositoryLink]
 ###Set Default Text Editor to Textmate
     mkdir ~/bin
     export PATH="$HOME/bin:$PATH" 
