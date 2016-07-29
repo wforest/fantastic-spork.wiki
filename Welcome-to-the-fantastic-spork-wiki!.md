@@ -4,6 +4,8 @@
     dw-utils watch
 ###View Mobile w/o Removing Cookie
     ?devicedebug=mobile
+###Test Order Confirmation Page
+    testorderconfirmation?orderid=[orderId]
 ###Create an Alias for Branch Checkout
     git config --global alias.[aliasName] 'checkout [branchName]'
     git [aliasName]
