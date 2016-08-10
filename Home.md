@@ -20,6 +20,9 @@
     export PATH="$HOME/bin:$PATH" 
     ln -s /Applications/TextMate.app/Contents/Resources/mate ~/bin/mate
     git config --global core.editor "mate -w"
+###Additional Git Features
+    npm install -g git-recent
+    npm install -g git-open
 ###Links
 * [Sandbox](https://dev23-na-wwwinc.demandware.net/on/demandware.store/Sites-Site/default/)  
 * [Jira](https://jira.cqlcorp.com)
