@@ -13,7 +13,7 @@
     git remote rename [currentName] [newName]
 ###Store github username and password
     git config --global credential.helper osxkeychain
-###ADD New Repository
+###Add New Repository
      git remote add upstream [remoteRepositoryLink]
 ###Set Default Text Editor to Textmate
     mkdir ~/bin
