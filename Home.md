@@ -15,6 +15,8 @@
     git config --global credential.helper osxkeychain
 ###Add New Repository
      git remote add upstream [remoteRepositoryLink]
+###Git Checkout Remote Branch
+     git checkout -t [remoteName]/[branchName]
 ###Set Default Text Editor to Textmate
     mkdir ~/bin
     export PATH="$HOME/bin:$PATH" 
