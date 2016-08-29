@@ -18,8 +18,8 @@
 * Enabled: Yes
 * No Start Date: Checked
 * No End Date: Checked
-* Coupons: Add foobar
-* Experiences: Add foobar promotion  
+* Coupons: Edit > foobar
+* Experiences: Add Experience > Add Promotion > foobar 
 
 ###Library Folders
 ####Merchant Tools > Content > Library Folder
