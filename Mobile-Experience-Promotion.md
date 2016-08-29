@@ -1,44 +1,29 @@
 ###Promotions
 ####Merchant Tools > Online Marketing > Promotions
-* ID
-** foobar
-* Name
-** foobar
-* Enabled
-** Yes
-* Exclusivity
-** Global  
+* ID: foobar
+* Name: foobar
+* Enabled: Yes
+* Exclusivity: Global  
 
 ###Coupons
 ####Merchant Tools > Online Marketing > Coupons
-* ID 
-** foobar
-*Coupon Code
-** FOOBAR
-* Enabled
-** Yes
-*Coupon type
-** Single Code  
+* ID: foobar
+* Coupon Code: FOOBAR
+* Enabled: Yes
+*Coupon type: Single Code  
 
 ###Campaigns
 ####Merchant Tools > Online Marketing > Campaigns
-* ID
-** foobar
-* Enabled
-** Yes
-* No Start Date
-** Checked
-* No End Date
-** Checked
-* Coupons
-** Add foobar
-* Experiences 
-** Add foobar promotion  
+* ID: foobar
+* Enabled: Yes
+* No Start Date: Checked
+* No End Date: Checked
+* Coupons: Add foobar
+* Experiences: Add foobar promotion  
 
 ###Library Folders
 ####Merchant Tools > Content > Library Folder
-* Create New Folder
-** promotions
+* Create New Folder: promotions
 * Open promotion folder
 * Add foobar coupoun
 * Add foobar promotion
