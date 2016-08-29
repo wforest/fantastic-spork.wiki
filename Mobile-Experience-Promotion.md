@@ -10,7 +10,7 @@
 * ID: foobar
 * Coupon Code: FOOBAR
 * Enabled: Yes
-*Coupon type: Single Code  
+* Coupon type: Single Code  
 
 ###Campaigns
 ####Merchant Tools > Online Marketing > Campaigns > New
