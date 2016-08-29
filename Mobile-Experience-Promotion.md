@@ -1,19 +1,19 @@
 ###Promotions
-####Merchant Tools > Online Marketing > Promotions
+####Merchant Tools > Online Marketing > Promotions > New
 * ID: foobar
 * Name: foobar
 * Enabled: Yes
 * Exclusivity: Global  
 
 ###Coupons
-####Merchant Tools > Online Marketing > Coupons
+####Merchant Tools > Online Marketing > Coupons > New
 * ID: foobar
 * Coupon Code: FOOBAR
 * Enabled: Yes
 *Coupon type: Single Code  
 
 ###Campaigns
-####Merchant Tools > Online Marketing > Campaigns
+####Merchant Tools > Online Marketing > Campaigns > New
 * ID: foobar
 * Enabled: Yes
 * No Start Date: Checked
