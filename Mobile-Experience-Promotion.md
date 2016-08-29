@@ -24,9 +24,9 @@
 ###Library Folders
 ####Merchant Tools > Content > Library Folder
 * Create New Folder: promotions
-* Open promotion folder
-* Add foobar coupoun
-* Add foobar promotion
+* Open promotion folder > 
+* Add foobar coupon > ID: foobar-1 > Online: Yes
+* Add foobar promotion > ID: foobar > Online: Yes
 * Mobile Body  
 `<style>`  
   `.wwmx{background:#ddd;padding:16px 8px; color:#222}`  
