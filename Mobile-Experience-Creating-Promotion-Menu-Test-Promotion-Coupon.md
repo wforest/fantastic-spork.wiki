@@ -42,7 +42,6 @@
 `<style>`  
   `.wwmx{background:#ddd;padding:16px 8px; color:#222}`  
 `</style>`  
-  
 `<div class="wwmx">`  
   `Lorem ipsum dolor sit amet`  
 `</div>`
