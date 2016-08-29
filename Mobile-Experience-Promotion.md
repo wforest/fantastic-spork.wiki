@@ -15,8 +15,7 @@
 * Enabled
 ** Yes
 *Coupon type
-** Single Code
-
+** Single Code  
 ###Campaigns
 ####Merchant Tools > Online Marketing > Campaigns
 * ID
