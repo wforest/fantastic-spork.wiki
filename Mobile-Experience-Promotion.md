@@ -13,6 +13,8 @@
 ####Merchant Tools > Online Marketing > Coupons
 * ID 
 ** foobar
+*Coupon Code
+** FOOBAR
 * Enabled
 ** Yes
 *Coupon type
