@@ -25,7 +25,7 @@
 ####Merchant Tools > Content > Library Folder
 * Create New Folder: promotions
 * Open promotion folder > 
-* Add foobar coupon > ID: foobar-1 > Online: Yes
+* Add foobar coupon > ID: foobar-1 > Name: FOOBAR > Online: Yes
 * Add foobar promotion > ID: foobar > Online: Yes
 * Mobile Body  
 `<style>`  
