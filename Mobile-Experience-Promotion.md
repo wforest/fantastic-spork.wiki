@@ -30,7 +30,7 @@
 * Coupons
 ** Add foobar
 * Experiences 
-** Add foobar promotion  
+** Add foobar promotion    
 ###Library Folders
 ####Merchant Tools > Content > Library Folder
 * Create New Folder
