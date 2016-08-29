@@ -8,6 +8,7 @@
 ** Yes
 * Exclusivity
 ** Global 
+
 ###Coupons
 ####Merchant Tools > Online Marketing > Coupons
 * ID 
@@ -16,6 +17,7 @@
 ** Yes
 *Coupon type
 ** Single Code
+
 ###Campaigns
 ####Merchant Tools > Online Marketing > Campaigns
 * ID
@@ -30,6 +32,7 @@
 ** Add foobar
 * Experiences 
 ** Add foobar promotion
+
 ###Library Folders
 ####Merchant Tools > Content > Library Folder
 * Create New Folder
