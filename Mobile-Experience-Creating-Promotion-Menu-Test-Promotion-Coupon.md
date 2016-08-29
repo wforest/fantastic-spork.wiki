@@ -7,8 +7,7 @@
 * Enabled
 ** Yes
 * Exclusivity
-** Global 
-
+** Global  
 ###Coupons
 ####Merchant Tools > Online Marketing > Coupons
 * ID 
@@ -31,8 +30,7 @@
 * Coupons
 ** Add foobar
 * Experiences 
-** Add foobar promotion
-
+** Add foobar promotion  
 ###Library Folders
 ####Merchant Tools > Content > Library Folder
 * Create New Folder
@@ -40,17 +38,11 @@
 * Open promotion folder
 * Add foobar coupoun
 * Add foobar promotion
-* Mobile Body
-
-`<style>`
-
-  `.wwmx{background:#ddd;padding:16px 8px; color:#222}`
-
-`</style>`
-    
-
-`<div class="wwmx">`
-
-  `Lorem ipsum dolor sit amet`
-
+* Mobile Body  
+`<style>`  
+  `.wwmx{background:#ddd;padding:16px 8px; color:#222}`  
+`</style>`  
+  
+`<div class="wwmx">`  
+  `Lorem ipsum dolor sit amet`  
 `</div>`
