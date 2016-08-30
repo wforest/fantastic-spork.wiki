@@ -3,3 +3,6 @@
 
 ###Templates > Resources > product.properties
 `product.persistentShopping.expand=Add to Cart`
+
+###Templates > Resources > components.properties
+`header.totop=Top`
