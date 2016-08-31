@@ -6,3 +6,9 @@
 
 ###Templates > Resources > components.properties
 `header.totop=Top`
+
+###Mobile Experience Improvement
+####Missing from Main Wiki
+* Administration > Site Development > System Object Types
+* Attribute Definitions - [If new definitions are needed]
+* Attribute Grouping > MobileConfigurations > Edit
