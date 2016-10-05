@@ -15,7 +15,7 @@
 * Operator: Equals (or is child of)
 * Value: Select > women, men, etc of desired product
 * SAVE
-* APPLY
+* APPLY  
 
 * Merchant Tools > Online Marketing > Coupon
 * Create New Coupon
@@ -24,7 +24,7 @@
 * Coupon Code: COUPON
 * SAVE
 * Enabled: Yes
-* SAVE
+* SAVE  
 
 * Merchant Tools > Online Marketing > Campaigns
 * Create New Campaign
@@ -39,6 +39,6 @@
 * Add Promotion
 * Search and Select Created Promotion
 * APPLY
-* APPLY
+* APPLY  
 
 #####Now add a qualifying product to cart, view cart, and enter coupon code 
