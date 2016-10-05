@@ -40,4 +40,5 @@
 * Search and Select Created Promotion
 * APPLY
 * APPLY
+
 #####Now add a qualifying product to cart, view cart, and enter coupon code 
