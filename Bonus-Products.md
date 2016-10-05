@@ -1,6 +1,7 @@
 ####Bonus Product w/choice
 * Select Desired Brand
-* Merchant Tools > Online Marketing > Promotions
+
+#####Merchant Tools > Online Marketing > Promotions
 * Create New Promotion
 * Enter ID: Test GWP
 * Enabled: Yes
@@ -18,7 +19,7 @@
 * APPLY  
   
 
-* Merchant Tools > Online Marketing > Coupon
+##### Merchant Tools > Online Marketing > Coupon
 * Create New Coupon
 * ID: Coupon
 * Coupon Type: Single Code
@@ -28,7 +29,7 @@
 * SAVE  
   
 
-* Merchant Tools > Online Marketing > Campaigns
+##### Merchant Tools > Online Marketing > Campaigns
 * Create New Campaign
 * ID: Test GWP
 * Enabled: Yes
