@@ -28,4 +28,4 @@
 ###Links
 * [Sandbox](https://dev23-na-wwwinc.demandware.net/on/demandware.store/Sites-Site/default/)  
 * [Jira](https://jira.cqlcorp.com)
-* [HipChat](https://cql.hipchat.com)* [Slack](https://cql.slack.com)
+* [Slack](https://cql.slack.com)
