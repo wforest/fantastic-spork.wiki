@@ -2,9 +2,9 @@
 `    npm run dev  `
 `    sh sandbox-sync.sh `
 `    dw-utils watch`
-###V iew Mobile w/o Removing Cookie
+### View Mobile w/o Removing Cookie
 `    ?devicedebug=mobile`
-###T est Order Confirmation Page
+### Test Order Confirmation Page
 `    testorderconfirmation?orderid=[orderId]`
 ### Create an Alias for Branch Checkout
 `    git config --global alias.[aliasName] 'checkout [branchName]'`
