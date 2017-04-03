@@ -16,15 +16,15 @@
 ### Add New Repository
 `     git remote add upstream [remoteRepositoryLink]`
 ### Git Checkout Remote Branch
-`*      git checkout -t [remoteName]/[branchName]`
+`git checkout -t [remoteName]/[branchName]`
 ### Set Default Text Editor to Textmate
-*     `mkdir ~/bin`
-*     `export PATH="$HOME/bin:$PATH" `
-*     `ln -s /Applications/TextMate.app/Contents/Resources/mate ~/bin/mate`
-*     `git config --global core.editor "mate -w"`
+`mkdir ~/bin`
+`export PATH="$HOME/bin:$PATH" `
+`ln -s /Applications/TextMate.app/Contents/Resources/mate ~/bin/mate`
+`git config --global core.editor "mate -w"`
 ### Additional Git NPM Packages
-*     `npm install -g git-recent`
-*     `npm install -g git-open`
+`npm install -g git-recent`
+`npm install -g git-open`
 ### Links
 * [Sandbox](https://dev23-na-wwwinc.demandware.net/on/demandware.store/Sites-Site/default/)  
 * [Jira](https://jira.cqlcorp.com)
